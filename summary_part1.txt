@@ -1,0 +1,7 @@
+Agentic Research Assistant Using Raw Python
+
+I built a production-style agentic research assistant in raw Python to demonstrate reflection, tool use, planning, and multi-agent systems. The application accepts a topic, creates a plan, gathers source snippets, drafts an answer, and runs a review step to catch gaps before revision. The workflow is intentionally modular so each agent has a clear role.
+
+Tool use is demonstrated through web-based source gathering, planning is demonstrated by breaking the task into sequential steps, and reflection is demonstrated by the reviewer that flags issues and triggers revision. A simple multi-agent design separates the planner, search tool, writer, and reviewer into distinct components.
+
+For latency and cost control, the workflow keeps tool calls minimal and limits revision loops. This project is suitable as a submit-ready prototype because it is explainable, lightweight, and easy to extend into a larger production system.
